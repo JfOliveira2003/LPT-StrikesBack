@@ -1,0 +1,3 @@
+First, set up the circuit. The circuit is represented on the circuit.jpeg image.
+
+Second, run the python script.

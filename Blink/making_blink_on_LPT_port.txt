@@ -1,0 +1,34 @@
+Circuit:
+
+Circuit Diagram:
+
+    Pin 2 (Data 0): Connect to the Resistor → Connect to the Anode (long leg / positive) of the LED.
+
+    Pin 25 (Ground): Connect to the Cathode (short leg / negative) of the LED.
+
+The Software (The Tricky Part)
+
+Modern operating systems (Windows XP and later, Linux) block software from directly touching hardware addresses for security reasons. To bypass this, we have to approach it based on your OS.
+Method A: Linux (Easiest for direct hardware access)
+
+Linux allows direct port access if you run the script as root (sudo). We can use Python with the smbus or standard file-writing techniques, but the cleanest way is using the parallel or ioperm libraries.
+
+First, to init the python environment:
+1) python3 -m venv <name_of_the_environment>
+
+Using python3 script using the pyparallel lib:
+
+1) install the lib:
+pip install pyparallel
+
+2) write the python script
+
+
+Run it with sudo privilleges:
+
+
+It was necessary to Run this command to temporarily unload the line-printer driver:
+
+sudo rmmod lp
+
+After, only to load the program and be happy:  sudo ./myenv/bin/python3 blink.py

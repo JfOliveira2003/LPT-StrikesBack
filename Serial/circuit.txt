@@ -1,0 +1,5 @@
+
+Pin 4 - LED
+Pin 5 - GND (Terra)
+Pin 7 - Buzzer
+Pin 8 - Infrared

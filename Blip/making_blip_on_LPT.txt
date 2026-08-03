@@ -1,0 +1,9 @@
+To enable Blip, we need to insert a buzzer and a infrared sensor on the circuit.
+
+The way the circuit was designed is represented on the circuit.jpeg image.
+
+After, we need to run the python script responsible for enabling the Blip.
+
+
+
+
