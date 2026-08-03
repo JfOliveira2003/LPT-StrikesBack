@@ -1,3 +1,9 @@
 First, set up the circuit. The circuit is represented on the circuit.jpeg image.
 
-Second, run the python script.
+Second, install the lib:
+
+pip install pyserial
+
+Give the needed permission:
+
+sudo usermod -aG dialout $USER
